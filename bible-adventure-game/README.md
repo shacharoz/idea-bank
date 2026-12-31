@@ -46,3 +46,7 @@ The full design is in [the game design document](game-design.md).
 ## Presentation
 
 [Living in the Holy Land](living-in-the-holy-land-presentation.pptx) (PowerPoint, in Hebrew).
+
+## Seminar work
+
+[The original seminar draft](seminar-draft-hebrew.doc) (Word, in Hebrew). It is not finished, and still has the team's internal comments.
