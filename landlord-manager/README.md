@@ -46,3 +46,8 @@ All names, addresses and amounts are invented.
 ![Costs the owner still has to pay back](images/reimbursements-euro.png)
 ![Three properties, each in its own currency](images/properties.png)
 ![Shared costs on a phone](images/phone-shared-costs.png)
+![The three properties on the dashboard, each with its own income and expenses](images/dashboard-cards.png)
+
+## Video
+
+[Script for a 45-second video](video-script.md)
