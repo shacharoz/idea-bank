@@ -2,7 +2,7 @@
 
 Ideas for games, learning experiences and interactive products by [Shachar Oz](https://www.flux-experiences.com/design/).
 
-There are 60 ideas here. Each one has its own folder, with the core concept, the issue it solves, the target user, the innovative solution and the business case.
+There are 63 ideas here. Each one has its own folder, with the core concept, the issue it solves, the target user, the innovative solution and the business case.
 
 ## Prototypes and projects
 
@@ -22,6 +22,7 @@ There are 60 ideas here. Each one has its own folder, with the core concept, the
 
 | Idea | What it is |
 |---|---|
+| [School, redesigned](school-redesigned/README.md) | A school that works like a research lab, where students finish with their first startup. |
 | [Four learning games](serious-games-workshop/README.md) | Four ideas from a serious games workshop: functions, gravity, Angry Birds and throwing. |
 | [Virtual classroom for learning games](game-based-classroom/README.md) | The teacher sees what every student does in the game, and where they get stuck. |
 | [Timetable generator](timetable-generator/README.md) | Enter the rules, and get several timetables to choose from. |
@@ -102,6 +103,8 @@ There are 60 ideas here. Each one has its own folder, with the core concept, the
 
 | Idea | What it is |
 |---|---|
+| [Lend an ear](lend-an-ear/README.md) | Hear what your friend is hearing right now, and feel together without talking. |
+| [Nearest free toilet](nearest-free-toilet/README.md) | Know which toilet is free before you walk there. |
 | [A tour of your dream house](vr-house-tour/README.md) | Architects let clients walk through their new home before it is built. |
 | [What do I wear tonight?](what-to-wear-tonight/README.md) | Try on your own clothes on the phone, before you reach the closet. |
 | [The talking plant](talking-plant/README.md) | A smart pot that lets the plant say what it needs. |
