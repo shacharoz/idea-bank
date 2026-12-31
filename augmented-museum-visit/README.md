@@ -1,0 +1,36 @@
+# Augmented museum visit
+
+Children help a prehistoric man solve his problems, using augmented reality on a tablet, and learn how the objects in the museum were really used.
+
+- **By:** Shachar Oz
+- **Made at:** Holon Institute of Technology (HIT), Technologies for Learning, 2009
+- **Stage:** concept and design
+
+## The problem
+
+Why do adults enjoy museums and children less? Because museums interest them less. The aim is to reshape the way we interact with museum exhibits, to better suit our needs, interests and mood.
+
+## How it works
+
+1. A group of children arrives at the museum. The teacher gives one tablet to each pair.
+2. The goal: come back in an hour, after solving as many tasks as you can.
+3. There are two routes: challenging or regular.
+4. The prehistoric man needs help right now. The first pair to help him gets a bonus.
+5. An example of a task, in his own words:
+   > "Like every day, we are going out to hunt. But yesterday my spear broke when I threw it at the mammoth. I need a new spear, and fast!"
+6. The scene comes to life. The children see the whole story, feel it and experience it.
+
+## What it is made of
+
+- Augmented reality
+- Game mechanics: story, tasks, time limit, choice of difficulty, bonus
+- Personalised tours and experiences
+- Work in pairs, with the teacher leading
+
+## Where else it could work
+
+Any museum or site with objects that once had a use: archaeology, science, nature, crafts.
+
+## Related project
+
+[The Last Battle](https://www.behance.net/gallery/45687445/The-Last-Battle), a mobile game activity for teenagers at the Weizmann Institute's Science Garden.
