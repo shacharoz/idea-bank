@@ -64,6 +64,10 @@ Museum exhibits used to present the idea.
 ![Stone tools on display](images/slide-image20.jpg)
 ![Utensils and hunting traps on display](images/slide-image21.jpg)
 
+## Presentation
+
+[AR as Educational Museum Experience](Educational_Museum_Experience_augmented.pdf) (PDF, 34 slides), by Gadi Yosef and Shachar Oz.
+
 ## Related project
 
 [The Last Battle](https://www.behance.net/gallery/45687445/The-Last-Battle), a mobile game activity for teenagers at the Weizmann Institute's Science Garden.
