@@ -31,6 +31,16 @@ Why do adults enjoy museums and children less? Because museums interest them les
 
 Any museum or site with objects that once had a use: archaeology, science, nature, crafts.
 
+## Pictures
+
+Museum exhibits used to present the idea.
+
+![Prehistoric man and woman figures in a museum, holding a spear](images/ar-museum1.JPG)
+![Prehistoric family around a fire, museum exhibit](images/ar-museum2.jpg)
+![Prehistoric scene, museum diorama](images/slide-image17.jpg)
+![Stone tools on display](images/slide-image20.jpg)
+![Utensils and hunting traps on display](images/slide-image21.jpg)
+
 ## Related project
 
 [The Last Battle](https://www.behance.net/gallery/45687445/The-Last-Battle), a mobile game activity for teenagers at the Weizmann Institute's Science Garden.
