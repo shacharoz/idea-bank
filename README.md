@@ -2,18 +2,19 @@
 
 Ideas for games, learning experiences and interactive products by [Shachar Oz](https://www.flux-experiences.com/design/).
 
-There are 63 ideas here. Each one has its own folder, with the core concept, the issue it solves, the target user, the innovative solution and the business case.
+There are 67 ideas here. Each one has its own folder, with the core concept, the issue it solves, the target user, the innovative solution and the business case.
 
 ## Prototypes and projects
 
 | Idea | What it is |
 |---|---|
 | [LandlordManager](landlord-manager/README.md) | Small landlords see what each property earns, and who pays which part of every cost |
-| [Freelancer Helper](freelancer-helper/README.md) | A freelancer's work in one place, from tracked hours to the invoice |
+| [Freelancer Helper](freelancer-helper/README.md) | A freelancer's work in one place, from the first contact to the invoice |
 | [Dolce Casa](dolce-casa/README.md) | A rental marketplace for long stays, built around trust. **Private** |
+| [Bando Hunter](bando-hunter/README.md) | Finds the Italian public grants that really fit your organisation. **Private** |
 | [Connecting Kids](connecting-kids/README.md) | Children in a war zone make friends with children around the world, each writing in their own language |
 | [Shopping Planner](shopping-planner/README.md) | Choose the dishes and the number of guests, and get a shopping list for each store |
-| [Bookim](bookim/README.md) | A local library made of the books people already have at home |
+| [Bookim](bookim/README.md) | A library made of the books that children already have at home |
 | [Smart Travel Planner](smart-travel-planner/README.md) | Tell it your mood, and it suggests what to do on your trip |
 | [Sentinel's Whisper](sentinels-whisper/README.md) | A joke about AI: the secret chat room of the machines |
 | [Augmented museum visit](augmented-museum-visit/README.md) | Children help a prehistoric man, using augmented reality, and learn how museum objects were used |
@@ -27,7 +28,7 @@ There are 63 ideas here. Each one has its own folder, with the core concept, the
 | [Virtual classroom for learning games](game-based-classroom/README.md) | The teacher sees what every student does in the game, and where they get stuck. |
 | [Timetable generator](timetable-generator/README.md) | Enter the rules, and get several timetables to choose from. |
 | [Learning with trading cards](educational-trading-cards/README.md) | Use the card games that children already love, to learn. |
-| [Bible adventure game](bible-adventure-game/README.md) | Play the hero of the chapter that you study in class. |
+| [Living in the Holy Land](bible-adventure-game/README.md) | A Bible adventure game: play the hero of the chapter that you study in class. |
 | [History missions game](history-missions-game/README.md) | Learn the history of Israel's founding through group missions. |
 | [WebQuest creator](webquest-creator/README.md) | Teachers build an online research task, with no technical knowledge. |
 | [Sharing school work online](school-work-sharing/README.md) | To download, you must first show that you understood, or share something yourself. |
@@ -81,6 +82,7 @@ There are 63 ideas here. Each one has its own folder, with the core concept, the
 
 | Idea | What it is |
 |---|---|
+| [Hire-o-mat](hire-o-mat/README.md) | Find a worker for today's shift, as easily as taking a can from a vending machine. |
 | [Photo albums in one place](photo-album-aggregator/README.md) | All your photo albums from all your social networks, in one place. |
 | [Only what is relevant now](relevance-filter/README.md) | The right message at the right moment, and silence the rest of the time. |
 | [Search inside your own files](search-inside-files/README.md) | Find a word in all your documents, whatever their type. |
@@ -103,6 +105,8 @@ There are 63 ideas here. Each one has its own folder, with the core concept, the
 
 | Idea | What it is |
 |---|---|
+| [PiSee](pisee/README.md) | A virtual babysitter that plays with children at the computer and helps with homework. |
+| [Shower game](shower-game/README.md) | Saving water in the shower becomes a family game. |
 | [Lend an ear](lend-an-ear/README.md) | Hear what your friend is hearing right now, and feel together without talking. |
 | [Nearest free toilet](nearest-free-toilet/README.md) | Know which toilet is free before you walk there. |
 | [A tour of your dream house](vr-house-tour/README.md) | Architects let clients walk through their new home before it is built. |
@@ -120,7 +124,7 @@ The ideas are free for any use, including commercial use.
 
 These are requests, not conditions:
 
-- **Credit:** I would appreciate a credit to Shachar Oz.
+- **Credit:** I would appreciate a credit to Shachar Oz, and to the partners who are named in the idea.
 - **Tell me when it is ready:** I would love to test it or use it.
 - **Work with me:** I would be happy to join as a design or business consultant.
 
