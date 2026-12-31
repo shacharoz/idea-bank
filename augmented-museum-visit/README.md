@@ -6,9 +6,23 @@ Children help a prehistoric man solve his problems, using augmented reality on a
 - **Made at:** Holon Institute of Technology (HIT), Technologies for Learning, 2009
 - **Stage:** concept and design
 
-## The problem
+## Core concept
+
+A museum visit becomes a mission. The children are not told what an object was for: they need it to help someone.
+
+## Issue it solves
 
 Why do adults enjoy museums and children less? Because museums interest them less. The aim is to reshape the way we interact with museum exhibits, to better suit our needs, interests and mood.
+
+## Target user
+
+- Children who visit a museum with their class
+- Teachers who lead the visit
+- Museums that want younger visitors to be more interested
+
+## Innovative solution
+
+The exhibits become tools in a story. To solve a task, the children have to understand how an object was really used.
 
 ## How it works
 
@@ -30,6 +44,15 @@ Why do adults enjoy museums and children less? Because museums interest them les
 ## Where else it could work
 
 Any museum or site with objects that once had a use: archaeology, science, nature, crafts.
+
+## Business case
+
+*These are assumptions to test, not proven figures.*
+
+- **Who pays:** the museum, or the school as part of the visit.
+- **Possible model:** a fee for creating the activity, then a yearly licence. The same game structure can serve other museums with new stories.
+- **Why they would pay:** more school visits, and children who want to come back.
+- **What to test first:** one route with a few tasks, in one museum, with one class.
 
 ## Pictures
 
