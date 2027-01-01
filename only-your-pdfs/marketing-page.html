@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Student PDF answers concept</title>
+<meta name="claude:search" content="Marketing landing page for a planned student website that answers questions only from uploaded PDFs, with the exact quote and page. Visitors try a concept preview with three sample questions, read what each part of the screen does, copy a documents-only prompt, compare ChatPDF as an existing option and see a $5 first-month offer. Highlighter yellow and ballpoint blue. Also: product concept page, pre-launch page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700&family=Figtree:wght@400;600&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12131a);--ink:light-dark(#15151c,#f1f1f4);--soft:light-dark(#55555f,#b5b5c0);--line:light-dark(#d9d9de,#363845);
+--hero:light-dark(#ffe537,#17256f);--blue:light-dark(#1d3ccc,#23379f);--link:light-dark(#1d3ccc,#a9b9ff);--card:light-dark(#fff,#1b1d27);--tint:light-dark(#f3f3f5,#252834);--mark:light-dark(#ffe537,#6b5e00);--pink:light-dark(#ffd3df,#5c1f35)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2,h3,p{margin:0}h1,h2,h3,.name{font-family:Gabarito,Figtree,sans-serif;font-weight:700;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px);max-width:17ch}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:21px;line-height:1.2}
+a{color:inherit;text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.hero{background:var(--hero);padding-top:0}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;padding:12px 0;margin-bottom:clamp(20px,3vw,40px)}
+.name{font-size:20px;margin-right:auto}.name small{font:400 14px Figtree,sans-serif;margin-left:6px}
+nav a{padding:10px 0;font-weight:600}
+.top{display:grid;grid-template-columns:1.25fr 1fr;gap:20px 48px;align-items:end;margin-bottom:28px}
+.top p{font-size:18px;max-width:48ch}.top b{display:block;margin-top:10px}
+/* app */
+.app{background:var(--card);border-radius:14px;overflow:hidden;box-shadow:0 18px 40px #0003;display:grid;grid-template-columns:1fr 1fr}
+.bar{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;padding:12px 20px;border-bottom:1px solid var(--line);font-size:14px}
+.bar span:last-child{color:var(--soft)}
+.chat{padding:20px;display:flex;flex-direction:column;gap:14px}
+.asks{display:flex;flex-direction:column;gap:6px}.asks p{font-size:14px;color:var(--soft)}
+.asks button{min-height:44px;text-align:left;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:none}
+.asks button:hover{border-color:var(--link)}.asks button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:transparent}
+.ans{display:grid;gap:12px;min-height:215px;align-content:start}.ans>p{font-size:17px}
+.quote{display:block;width:100%;text-align:left;background:var(--tint);border:0;border-radius:8px;padding:12px 14px}
+.quote q{font-family:"Source Serif 4",Georgia,serif;font-size:17px;display:block}
+.quote span{display:block;font-size:14px;margin-top:6px;color:var(--link);font-weight:600}
+.hid{background:var(--pink);border-radius:8px;padding:10px 14px;font-size:15px!important}
+.view{background:var(--tint);padding:20px;border-left:1px solid var(--line)}
+.sheet{background:light-dark(#fff,#20222d);padding:clamp(18px,3vw,32px);height:100%;box-shadow:0 2px 8px #0002;font:16px/1.6 "Source Serif 4",Georgia,serif;display:flex;flex-direction:column;gap:12px}
+.sheet b{font-size:20px;line-height:1.2}.sheet footer{margin-top:auto;font-size:14px;color:var(--soft);display:flex;justify-content:space-between;gap:12px}
+mark{background:var(--mark);color:inherit;padding:2px 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.note{font-size:14px;margin-top:14px}
+/* tour */
+.tour{display:grid;grid-template-columns:repeat(6,1fr);gap:36px 24px;margin-top:32px}
+.tour article{grid-column:span 2;display:flex;flex-direction:column;gap:10px}.tour article:nth-child(-n+2){grid-column:span 3}
+.crop{background:var(--hero);border-radius:10px;padding:22px;height:210px;display:grid;align-content:center;margin-bottom:6px}
+.crop>div{background:var(--card);border-radius:8px;padding:14px 16px;font-size:15px;box-shadow:0 4px 12px #0002}
+.crop .drop{border:2px dashed var(--link);text-align:center;box-shadow:none}.file{display:flex;justify-content:space-between;gap:10px;margin-top:8px}
+.crop .quote{padding:0;background:none}.crop .field{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.field i{font-style:normal;background:var(--blue);color:#fff;padding:6px 14px;border-radius:6px;font-weight:600}
+.crop .pinkbox{background:var(--pink)}
+.tour p{color:var(--soft);max-width:56ch}
+/* check */
+.check{background:var(--blue);color:#fff}
+.flow{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:20px;margin:32px 0}
+.flow>div{border-top:2px solid #fff;padding-top:14px}.flow p{margin-top:6px}
+.out{display:grid;gap:10px}.flow .out{border:0;padding:0}.out p{margin:0;padding:12px 16px;border-radius:8px;color:#15151c;background:#ffe537}.out p+p{background:#ffd3df}
+.limit{font-size:19px;max-width:62ch}
+/* today */
+.today{display:grid;grid-template-columns:1.15fr 1fr;gap:36px 48px;margin-top:32px}
+.today article{display:flex;flex-direction:column;gap:12px;align-items:flex-start}.today p{max-width:60ch}
+.today h3{font-size:24px}.today pre{margin:0;width:100%;background:var(--tint);border-radius:10px;padding:18px 20px;font:15px/1.6 Figtree,system-ui,sans-serif;white-space:pre-wrap}
+.today button{min-height:44px;padding:8px 20px;border:0;border-radius:8px;background:var(--blue);color:#fff;font-weight:600}
+.today dl{margin:0;width:100%}.today dl div{display:grid;grid-template-columns:7em 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.today dt{font-weight:600}.today dd{margin:0}
+.today a{color:var(--link)}.today .src{font-size:14px;color:var(--soft)}
+/* offer */
+.offer .in{display:grid;grid-template-columns:auto 1fr;gap:24px 64px;align-items:center}
+.price{font:700 clamp(96px,17vw,200px)/.85 Gabarito,sans-serif}.price small{display:block;font:600 17px/1.3 Figtree,sans-serif;margin-top:16px}
+.offer h2{margin-bottom:14px}.offer p{font-size:18px;max-width:56ch;margin-bottom:12px}
+.offer{background:var(--hero)}
+.qa{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px;margin-top:28px}.qa p{margin-top:6px;color:var(--soft);max-width:60ch}
+.end{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:var(--soft)}
+@media(max-width:860px){.tour article,.tour article:nth-child(-n+2){grid-column:span 3}.tour article:last-child{grid-column:1/-1}.top{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.flow .out{grid-column:1/-1}}
+@media(max-width:640px){.app,.flow,.qa,.today,.offer .in{grid-template-columns:1fr}.view{border-left:0;border-top:1px solid var(--line);padding:14px}.tour{display:flex;flex-direction:column}.crop{height:auto;min-height:150px}.ans{min-height:0}.name{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="band hero"><div class="in">
+<nav aria-label="Page"><span class="name">Only Your PDFs <small>(working title)</small></span><a href="#screen">The screen</a><a href="#check">Quote check</a><a href="#today">What exists today</a><a href="#offer">First month</a></nav>
+<div class="top"><h1>Answers from your PDFs, with the quote and page</h1>
+<p>Upload your course PDFs and ask a question. Every answer would come only from those files and show you where to check it.<b>This website is planned. It isn't built yet.</b></p></div>
+<section class="app" aria-label="Concept preview">
+<div class="bar"><strong>Membrane transport.pdf</strong><span>Concept preview</span></div>
+<div class="chat"><div class="asks" id="asks"><p>Pick a sample question</p></div><div class="ans" id="ans" aria-live="polite"></div></div>
+<div class="view" id="view"><div class="sheet" id="sheet"></div></div>
+</section>
+<p class="note">The PDF, questions and answers in this preview are samples written for this page. No AI is running here.</p>
+</div></header>
+
+<main>
+<section class="band" id="screen"><div class="in"><h2>What you'd see on the screen</h2>
+<div class="tour">
+<article><div class="crop" aria-hidden="true"><div class="drop">Drop your PDFs here<div class="file"><strong>Membrane transport.pdf</strong><span>Ready</span></div></div></div><h3>Your files</h3><p>Drag in your lecture notes or readings. It would open in your web browser like any website, so there is nothing to install. The files you add are the only source for answers.</p></article>
+<article><div class="crop" aria-hidden="true"><div class="field"><span>Does osmosis use energy?</span><i>Ask</i></div></div><h3>The question box</h3><p>Ask in your own words, as you would ask a classmate. The answer appears underneath, next to the PDF.</p></article>
+<article><div class="crop" aria-hidden="true"><div><div class="quote"><q>Osmosis needs no energy from the cell.</q><span>Page 7, show in PDF</span></div></div></div><h3>The quote card</h3><p>Each answer comes with the exact words from your PDF and the page number. Select the card to see the passage highlighted on its page.</p></article>
+<article><div class="crop" aria-hidden="true"><div class="pinkbox">1 quote hidden. Its wording isn't in your PDF.</div></div><h3>The hidden quote notice</h3><p>If the AI gives a quote that isn't in your PDF, you don't see that quote. You see a notice that one was removed.</p></article>
+<article><div class="crop" aria-hidden="true"><div><strong>Not found in your PDFs.</strong></div></div><h3>The "not found" answer</h3><p>If your files don't cover the question, the answer says so. It doesn't search the web to fill the gap.</p></article>
+</div></div></section>
+
+<section class="band check" id="check"><div class="in"><h2>Every quote would be checked before you see it</h2>
+<div class="flow"><div><h3>The AI answers</h3><p>It reads the relevant pages of your PDFs and picks the quotes behind its answer.</p></div>
+<div><h3>The website checks</h3><p>It searches your PDF for the exact wording of each quote. This is a text search, separate from the AI.</p></div>
+<div class="out"><p><strong>Wording found:</strong> you see the quote and its page.</p><p><strong>Wording not found:</strong> the quote is hidden.</p></div></div>
+<p class="limit">This check catches made-up quotes. The AI can still misread a real one, so read the quote before you rely on the answer.</p></div></section>
+
+<section class="band" id="today"><div class="in"><h2>What exists today</h2>
+<div class="today">
+<article><h3>A prompt you can paste into ChatGPT</h3><p>Attach your PDFs to a chat, paste this, then ask your question.</p>
+<pre id="prompt">Answer only from the attached documents. Do not search the web or use your own knowledge.
+After every claim, give the file name, the page, and an exact quote in quotation marks.
+If the documents do not contain the answer, reply only: "Not found in the documents."
+If they answer only part of the question, say which part is missing.
+Before replying, remove any claim you cannot support with a quote.</pre><button id="copy">Copy the prompt</button>
+<p>This is an instruction to the AI, and it may not always follow it. Nothing checks the quotes for you, so look them up in your PDF yourself.</p>
+<p class="src">Free ChatGPT accounts can <a href="https://help.openai.com/en/articles/8555545-file-uploads-faq">upload up to 3 files a day</a>, and only the text in a PDF is read, not the images.</p></article>
+<article><h3>ChatPDF</h3><p><a href="https://www.chatpdf.com/">ChatPDF</a> is a website where you upload documents and ask questions about them.</p>
+<dl><div><dt>Files</dt><dd>PDF, Word, PowerPoint, Markdown and text</dd></div>
+<div><dt>References</dt><dd>Answers include citations linked to the original PDF</dd></div>
+<div><dt>Free plan</dt><dd>2 documents a day</dd></div>
+<div><dt>Paid plan</dt><dd>About €16.99 a month, or €8.25 a month billed yearly</dd></div></dl>
+<p>Its homepage doesn't say whether answers are limited to your documents, or whether each quote is checked against them.</p>
+<p class="src">From ChatPDF's homepage, December 2026. Paid prices are from <a href="https://aivario.com/tools/chatpdf">a review updated in October 2026</a> and may vary. We haven't tested ChatPDF.</p></article>
+</div></div></section>
+
+<section class="band offer" id="offer"><div class="in"><div class="price">$5<small>per month</small></div>
+<div><h2>Would you use this? Help decide if it gets built</h2><p>Students who want it are being asked to prepay $5 for their first month. If the website isn't built, you get the $5 back.</p>
+<p><strong>To join, reply to the person who sent you this page.</strong> They will tell you how to pay. This page doesn't take payments.</p></div></div></section>
+
+<section class="band"><div class="in"><h2>Before you decide</h2><div class="qa">
+<div><h3>Can I use it today?</h3><p>No. The preview above shows how it is meant to work, and details may change if it is built.</p></div>
+<div><h3>I already use a prompt in ChatGPT. Why this?</h3><p>A prompt can ask the AI to quote correctly. This website would also check each quote against your PDF, and show you the page beside the answer. If your prompt does enough for you, keep using it.</p></div>
+<div><h3>Will the answers always be right?</h3><p>No. You'd get the evidence next to each answer so that you can check it quickly.</p></div>
+<div><h3>What would happen to my PDFs?</h3><p>The relevant pages would go to an online AI service to answer your question. Storage and deletion rules aren't decided yet. You don't need to send any files now.</p></div>
+</div></div></section>
+</main>
+<footer class="band end"><div class="in">Only Your PDFs is a working title for a planned website.</div></footer>
+<script>{
+const $=i=>document.getElementById(i);
+const pages={7:['Osmosis',['Osmosis is the net movement of water across a selectively permeable membrane. Water moves from the side with less dissolved solute to the side with more.','Osmosis needs no energy from the cell. It continues until the two sides balance, or until pressure stops it.','In a hypotonic solution, an animal cell takes in water and swells.']],
+9:['Active transport',['Active transport moves substances against their concentration gradient, so the cell must supply energy.','The sodium-potassium pump moves three sodium ions out of the cell and two potassium ions in for each ATP molecule it uses.','The pump helps to maintain the resting potential of nerve cells.']]};
+// The preview runs the real idea: a quote is shown only if its exact wording is on the page.
+const qs=[{q:'Does osmosis use energy?',a:'No. Your notes say that osmosis needs no energy from the cell.',p:7,quotes:['Osmosis needs no energy from the cell.']},
+{q:'What does the sodium-potassium pump do?',a:'It moves three sodium ions out of the cell and two potassium ions in, using one ATP molecule each time.',p:9,quotes:['The sodium-potassium pump moves three sodium ions out of the cell and two potassium ions in for each ATP molecule it uses.','The pump was the first ion pump ever described.']},
+{q:'Who first described osmosis?',a:'',p:7,quotes:[]}];
+const show=n=>{const s=qs[n],[t,ps]=pages[s.p],ok=s.quotes.filter(x=>ps.some(p=>p.includes(x))),bad=s.quotes.length-ok.length;
+$('ans').innerHTML=s.a?`<p>${s.a}</p>`+ok.map(x=>`<button class="quote"><q>${x}</q><span>Page ${s.p}, show in PDF</span></button>`).join('')+(bad?`<p class="hid">${bad} quote hidden. Its wording isn't in your PDF.</p>`:''):`<p><strong>Not found in your PDFs.</strong></p><p>Membrane transport.pdf explains osmosis but doesn't say who first described it.</p>`;
+$('sheet').innerHTML=`<b>${t}</b>`+ps.map(p=>`<p>${ok.reduce((h,x)=>h.replace(x,`<mark>${x}</mark>`),p)}</p>`).join('')+`<footer><span>Membrane transport</span><span>Page ${s.p}</span></footer>`;
+document.querySelectorAll('#asks button').forEach((b,i)=>b.setAttribute('aria-pressed',i===n))};
+$('asks').insertAdjacentHTML('beforeend',qs.map(s=>`<button>${s.q}</button>`).join(''));
+document.querySelectorAll('#asks button').forEach((b,i)=>b.addEventListener('click',()=>show(i)));
+$('ans').addEventListener('click',e=>{if(!e.target.closest('.quote'))return;const m=$('sheet').querySelector('mark');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;m.scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'});
+if(!calm)m.animate([{backgroundColor:'#ff7fa5'},{}],{duration:900})});
+$('copy').addEventListener('click',async()=>{const b=$('copy');try{await navigator.clipboard.writeText($('prompt').textContent);b.textContent='Copied'}
+catch{getSelection().selectAllChildren($('prompt'));b.textContent='Selected, now press Ctrl+C or Cmd+C'}setTimeout(()=>b.textContent='Copy the prompt',3000)});
+show(0)}</script></body></html>

@@ -5,10 +5,11 @@ Ask your course PDFs a question, and get an answer with the exact quote and page
 - **By:** Shachar Oz
 - **Stage:** idea, with a concept page
 - **Name:** a working title
+- **See it:** [the concept page](https://www.flux-experiences.com/projects/closed-information-ai-chat/)
 
 ![Concept preview: a question, the answer with its quote, and the same passage marked in the PDF](images/concept-preview.png)
 
-*A concept preview with sample text. No AI is running in it.*
+*A concept preview with sample text. No AI is running in it. [Try it on the concept page](https://www.flux-experiences.com/projects/closed-information-ai-chat/).*
 
 ## Core concept
 
@@ -43,7 +44,7 @@ The check catches invented quotes. It does not catch a real quote that the AI un
 
 ## Notes
 
-Until it exists, this prompt does part of the work. Attach your PDFs to an AI chat, and paste it before your question:
+Until it exists, [this prompt](documents-only-prompt.txt) does part of the work. Attach your PDFs to an AI chat, and paste it before your question:
 
 ```text
 Answer only from the attached documents. Do not search the web or use your own knowledge.
@@ -54,3 +55,15 @@ Before replying, remove any claim you cannot support with a quote.
 ```
 
 The AI may not always follow it, so look up the quotes yourself.
+
+## Files
+
+| File | What it is |
+|---|---|
+| [marketing-page.html](marketing-page.html) | The concept page. It is [online here](https://www.flux-experiences.com/projects/closed-information-ai-chat/) |
+| [pitch-to-students.txt](pitch-to-students.txt) | The message that asks students to prepay |
+| [documents-only-prompt.txt](documents-only-prompt.txt) | The prompt above, ready to copy |
+| [research/research-findings.docx](research/research-findings.docx) | Existing tools, costs and competitors, December 2026 |
+| [test/example-doc-bible.docx](test/example-doc-bible.docx) | A short document with invented facts, used for the test |
+| [test/gpt-test-questions.txt](test/gpt-test-questions.txt) | The prompt with 20 questions about that document |
+| [test/document-only-test-results.docx](test/document-only-test-results.docx) | The answers, and which bad quotes the check caught. It was not a blind test |
