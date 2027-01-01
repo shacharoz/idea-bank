@@ -2,7 +2,7 @@
 
 Ideas for games, learning experiences and interactive products by [Shachar Oz](https://www.flux-experiences.com/design/).
 
-There are 67 ideas here. Each one has its own folder, with the core concept, the issue it solves, the target user, the innovative solution and the business case.
+There are 68 ideas here. Each one has its own folder, with the core concept, the issue it solves, the target user, the innovative solution and the business case.
 
 ## Prototypes and projects
 
@@ -32,6 +32,7 @@ There are 67 ideas here. Each one has its own folder, with the core concept, the
 | [History missions game](history-missions-game/README.md) | Learn the history of Israel's founding through group missions. |
 | [WebQuest creator](webquest-creator/README.md) | Teachers build an online research task, with no technical knowledge. |
 | [Sharing school work online](school-work-sharing/README.md) | To download, you must first show that you understood, or share something yourself. |
+| [Only Your PDFs](only-your-pdfs/README.md) | Ask your course PDFs a question, and get an answer with the exact quote and page. |
 | [Show me how to solve it](math-solution-steps/README.md) | Not only the answer, but the best way to reach it. |
 | [Siduron: a time organiser for students](student-time-organizer/README.md) | All your assignments and exams in one calendar, filled in by your teachers. |
 | [Photography course for beginners](online-photography-course/README.md) | Learn the simple principles of photography, and pay only for the time you read. |

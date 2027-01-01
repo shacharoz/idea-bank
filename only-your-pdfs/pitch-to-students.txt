@@ -1,0 +1,7 @@
+Hi! I'm planning a study tool and want to know if it's worth building.
+
+You upload your course PDFs and ask questions. It's designed to answer only from your files, and every answer shows the exact quote and page, so you can check it yourself. If a quote isn't really in your PDF, it gets hidden. If your files don't contain the answer, it tells you so. Nothing to install.
+
+It doesn't exist yet. I'm looking for the first students to back it: $5 now covers your first month, and you get the full $5 back if I don't build it.
+
+Would you prepay $5 for this? If yes, reply "I'm in" and I'll send you the payment details. If not, tell me what's missing or what you use instead. That helps me just as much.
